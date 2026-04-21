@@ -1,0 +1,59 @@
+/* Math OCR Plugin Styles */
+
+.math-ocr-modal {
+    padding: 20px;
+}
+
+.math-ocr-modal h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--text-normal);
+}
+
+.math-ocr-modal p {
+    margin: 10px 0;
+    color: var(--text-muted);
+}
+
+.math-ocr-modal ol,
+.math-ocr-modal ul {
+    margin: 10px 0;
+    padding-left: 25px;
+}
+
+.math-ocr-modal li {
+    margin: 8px 0;
+    color: var(--text-normal);
+}
+
+.math-ocr-modal .mod-warning {
+    background-color: var(--background-modifier-error);
+    padding: 15px;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.math-ocr-modal button {
+    margin-top: 20px;
+    padding: 8px 20px;
+    background-color: var(--interactive-accent);
+    color: var(--text-on-accent);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.math-ocr-modal button:hover {
+    background-color: var(--interactive-accent-hover);
+}
+
+/* Settings styles */
+.setting-item-description a {
+    color: var(--interactive-accent);
+    text-decoration: none;
+}
+
+.setting-item-description a:hover {
+    text-decoration: underline;
+}
