@@ -199,10 +199,6 @@ MIT License
 - ✨ 自动转换为 MathJax 格式
 - 🎨 友好的用户界面和设置面板
 
-## 联系方式 (Contact)
-
-- GitHub: [yourusername/obsidian-math-ocr](https://github.com/yourusername/obsidian-math-ocr)
-- Issues: [Report a bug](https://github.com/yourusername/obsidian-math-ocr/issues)
 
 ---
 
